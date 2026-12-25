@@ -1,5 +1,7 @@
 # Automated Research
 
+Who proposes a candidate, runs the experiment and judges the result? These systems automate different parts of research. The comparisons track which decisions remain with people and how search budgets and independent checks affect the evidence.
+
 ## Program and algorithm discovery
 
 - **AlphaTensor** - Reinforcement learning searches tensor decompositions for matrix multiplication. Finds a 4-by-4 algorithm using 47 rather than 49 multiplications over the two-element field; this result does not apply to arbitrary real-valued matrices. [Fawzi et al. 2022](<https://doi.org/10.1038/s41586-022-05172-4> "Discovering faster matrix multiplication algorithms with reinforcement learning; Nature").

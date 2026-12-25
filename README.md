@@ -32,6 +32,7 @@
 - **ML engineering benchmarks** - [MLE-bench](https://mlpapers.org/automl/#evaluation) tests agents on ML competitions. Competition scores measure task performance; PaperBench instead checks replication of specified research results. Neither alone establishes novelty.
 - **MLS-Bench** - Tests 140 tasks across 12 domains with fixed editable components, capacity limits and multiple evaluation settings. Agents usually trail reproduced human methods even with their code in context; removing capacity limits lets some scores rise through larger models. [Lyu et al. 2026](<https://arxiv.org/abs/2605.08678v3> "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI; NeurIPS").
 - **Unsatz** - Agents buy experiments and infer hidden variables and equations in 80 simulated systems. A supplied fitter estimates coefficients. Nine LLMs solve 21-60% on unseen interventions, longer horizons and conditions outside the explored range. [Ji et al. 2026](<https://arxiv.org/abs/2611.03713v1> "Unsatz: Evaluating Scientific Discovery Without a Given Ansatz; arXiv").
+- **Parallel research agents** - On code optimization tasks, independent agents improved the best reward at fixed elapsed time. At equal total search steps, larger groups initially lagged a single agent and later approached its score. Agents worked without exchanging proposals. [Jiang et al. 2026](<https://arxiv.org/abs/2612.15488v1> "On the science of autonomous research and discovery I; arXiv").
 
 ## Software
 
